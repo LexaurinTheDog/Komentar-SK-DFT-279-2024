@@ -480,10 +480,18 @@ Príklad: Z platby 0,80 eura by pri sadzbe 0,4 % vznikla daň 0,0032 eura, ktor�
 > (2) Pri dani, ktorej predmetom je použitie platobnej karty, je zdaňovacím obdobím kalendárny rok, v ktorom bola platobná karta použitá.
 >
 > (3) Zdaňovacím obdobím platiteľa dane podľa § 3 ods. 3 písm. d) je kalendárny mesiac, v ktorom daňovník uhradil preúčtované náklady, súvisiace s vykonaním finančnej transakcie, pričom za úhradu sa považuje aj započítanie pohľadávok.
+>
+> (4) Posledným zdaňovacím obdobím podľa
+>
+> a) odseku 1 je december 2027,
+>
+> b) odseku 2 je kalendárny rok 2027,
+>
+> c) odseku 3 je kalendárny mesiac, v ktorom daňovník uhradil preúčtované náklady súvisiace s vykonaním finančnej transakcie, ktorá bola uskutočnená do 31. decembra 2027.
 
 **Výklad:**
 
-Ustanovenie § 9 určuje zdaňovacie obdobie, teda časový úsek, za ktorý sa daň zisťuje, oznamuje a odvádza (§ 10 ods. 1 a 4). Zákon pozná tri režimy.
+Ustanovenie § 9 určuje zdaňovacie obdobie, teda časový úsek, za ktorý sa daň zisťuje, oznamuje a odvádza (§ 10 ods. 1 a 4). Zákon pozná tri režimy a od 17. 12. 2026 aj výslovne určené posledné zdaňovacie obdobie pre každý z nich.
 
 Podľa **odseku 1** je všeobecným zdaňovacím obdobím kalendárny mesiac. Daň vybratá z finančných transakcií v jednom mesiaci sa odvádza do konca nasledujúceho mesiaca. Na mesačné obdobie odkazuje aj § 2 ods. 2 pri počítaní 15-dňovej hranice stálej prevádzkarne.
 
@@ -492,6 +500,10 @@ Podľa **odseku 2** je pri dani z použitia platobnej karty zdaňovacím období
 Podľa **odseku 3** je pri platiteľovi dane podľa § 3 ods. 3 písm. d), teda pri daňovníkovi, ktorému boli preúčtované náklady, zdaňovacím obdobím kalendárny mesiac, v ktorom daňovník preúčtované náklady uhradil. Rozhodujúci nie je mesiac, keď inú osobu transakcia zaťažila, ani mesiac vystavenia vyúčtovania, ale mesiac úhrady. Za úhradu sa výslovne považuje aj započítanie pohľadávok, takže povinnosť nemožno odložiť tým, že sa preúčtované náklady nevyrovnajú platbou, ale vzájomným zápočtom.
 
 Príklad: Materská spoločnosť vyúčtuje dcérskej spoločnosti v marci náklady na platby vykonané v januári; dcérska spoločnosť ich započíta proti svojej pohľadávke v máji. Zdaňovacím obdobím je máj.
+
+**Odsek 4** doplnil zákon č. 317/2026 Z. z. s účinnosťou od 17. 12. 2026. Určuje posledné zdaňovacie obdobie pre všetky tri režimy, a tým časovo ohraničuje uplatňovanie dane. Pri mesačnom režime podľa odseku 1 je posledným zdaňovacím obdobím december 2027; daň zaň sa odvedie a oznámenie predloží najneskôr do konca januára 2028 (§ 10 ods. 1). Pri dani z použitia platobnej karty je posledným zdaňovacím obdobím kalendárny rok 2027, takže použitie karty po 31. 12. 2027 už do žiadneho zdaňovacieho obdobia nespadá.
+
+Pri preúčtovaných nákladoch podľa odseku 3 zákon neurčuje pevný kalendárny mesiac. Posledným zdaňovacím obdobím je mesiac, v ktorom daňovník uhradí (aj započítaním) preúčtované náklady súvisiace s finančnou transakciou uskutočnenou do 31. 12. 2027. Rozhodujúci je teda dátum uskutočnenia pôvodnej transakcie, nie dátum úhrady: ak sa náklady na transakciu z decembra 2027 uhradia až v roku 2028, zdaňovacím obdobím je mesiac tejto úhrady v roku 2028. Náklady na transakcie uskutočnené po 31. 12. 2027 už zdaňovacie obdobie podľa odseku 3 nezakladajú.
 
 ### § 10 — Platenie dane a správa dane
 

@@ -7,9 +7,10 @@
 - **Číslo:** 279/2024 Z. z.
 - **Názov:** zákon o dani z finančných transakcií a o zmene a doplnení niektorých zákonov
 - **Účinnosť pôvodného znenia:** 1. 1. 2025 (čl. IV); prvým zdaňovacím obdobím bol apríl 2025 (§ 13 ods. 2)
-- **Komentované konsolidované znenie účinné od:** 1. 1. 2026 (verzia 20260101; Slov-Lex eviduje okrem vyhláseného znenia štyri časové verzie, menené zákonmi č. 354/2024 Z. z., 26/2025 Z. z., 176/2025 Z. z. a 272/2025 Z. z.)
-- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2024/279/20260101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2024/279/ZZ_2024_279_20260101.pdf)
-- **Budúce znenia:** ku dňu spracovania (9. 12. 2026) nie sú evidované
+- **Komentované konsolidované znenie účinné od:** 17. 12. 2026 (verzia 20261217; Slov-Lex eviduje okrem vyhláseného znenia päť časových verzií, menené zákonmi č. 354/2024 Z. z., 26/2025 Z. z., 176/2025 Z. z., 272/2025 Z. z. a 317/2026 Z. z.)
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 17. 12. 2026; prepracované boli ustanovenia § 9 čl. I (posledné zdaňovacie obdobia v roku 2027).
+- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2024/279/20261217.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2024/279/ZZ_2024_279_20261217.pdf)
+- **Budúce znenia:** ku dňu aktualizácie (23. 12. 2026) nie sú evidované
 
 ## Systematika zákona
 
@@ -20,13 +21,13 @@ Zákon má podobu zákona s novelizačnými článkami. **Čl. I** obsahuje samo
 - § 3 — daňovník, osoby vyňaté z okruhu daňovníkov a platiteľ dane,
 - § 4 — predmet dane a katalóg platobných operácií, ktoré predmetom dane nie sú,
 - § 5 až § 8 — základ dane, sadzby dane (0,4 % so stropom 40 eur, 0,8 % pri výbere hotovosti, 2 eurá za platobnú kartu), výpočet, minimálna daň a zaokrúhľovanie,
-- § 9 — zdaňovacie obdobie (mesačné, pri platobnej karte ročné),
+- § 9 — zdaňovacie obdobie (mesačné, pri platobnej karte ročné) a posledné zdaňovacie obdobia v roku 2027,
 - § 10 a § 11 — platenie a odvod dane, oznámenie o výške dane, samovýpočet, vedenie a uchovávanie záznamov,
 - § 12 až § 14 — spoločné, prechodné a záverečné ustanovenia (subsidiárne použitie Daňového poriadku, žiadosť o vysvetlenie a sťažnosť daňovníka, vrátenie dane pri prostriedkoch EÚ, oznamovacie povinnosti, prechodné pravidlá k zavedeniu dane a k zmene § 3 ods. 1 od 1. 1. 2026).
 
 **Čl. II** dopĺňa daňový poriadok tak, aby sa daň z finančných transakcií stala daňou v jeho zmysle. **Čl. III** mení § 19 ods. 3 písm. j) zákona o dani z príjmov a zaraďuje daň z finančných transakcií medzi daňové výdavky. **Čl. IV** upravuje účinnosť.
 
-Komentované znenie účinné od 1. 1. 2026 sa od predchádzajúcej časovej verzie odlišuje najmä vymedzením daňovníka: daňovníkom je už len právnická osoba, zákon rozlišuje daňovníka s neobmedzenou a obmedzenou daňovou povinnosťou a zavádza pojem stálej prevádzkarne. Niektoré ustanovenia (najmä § 11 ods. 1 písm. a) a § 13 ods. 1) však ešte odrážajú pôvodnú úpravu, ktorá sa vzťahovala aj na fyzické osoby – podnikateľov; komentár na to pri jednotlivých ustanoveniach upozorňuje.
+Znenie účinné od 1. 1. 2026 sa od predchádzajúcej časovej verzie odlišovalo najmä vymedzením daňovníka: daňovníkom je už len právnická osoba, zákon rozlišuje daňovníka s neobmedzenou a obmedzenou daňovou povinnosťou a zavádza pojem stálej prevádzkarne. Niektoré ustanovenia (najmä § 11 ods. 1 písm. a) a § 13 ods. 1) však ešte odrážajú pôvodnú úpravu, ktorá sa vzťahovala aj na fyzické osoby – podnikateľov; komentár na to pri jednotlivých ustanoveniach upozorňuje. Zákon č. 317/2026 Z. z. s účinnosťou od 17. 12. 2026 doplnil do § 9 nový odsek 4, ktorý určuje posledné zdaňovacie obdobia (december 2027, pri platobnej karte rok 2027, pri preúčtovaných nákladoch transakcie uskutočnené do 31. 12. 2027).
 
 ## Členenie komentára
 
@@ -37,7 +38,7 @@ Spolu 17 jednotiek. Pri novelizačných článkoch komentár vykladá obsah a do
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text sa ručne neupravuje a odkazy na poznámky pod čiarou (napr. [1], [27ba]) sa ponechávajú tak, ako sú v zdroji. Výklad sa opiera o text zákona, poznámky pod čiarou a predpisy, na ktoré zákon odkazuje; pri opise zmien z roku 2026 aj o predchádzajúcu časovú verziu zverejnenú na Slov-Lexe. Nevyužíva komerčné právne databázy. Príklady v komentári sú fiktívne a slúžia len na ilustráciu. **Judikatúra nie je súčasťou tejto verzie.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text sa ručne neupravuje a odkazy na poznámky pod čiarou (napr. [1], [27ba]) sa ponechávajú tak, ako sú v zdroji. Výklad sa opiera o text zákona, poznámky pod čiarou a predpisy, na ktoré zákon odkazuje; pri opise zmien z roku 2026 aj o predchádzajúce časové verzie zverejnenú na Slov-Lexe. Nevyužíva komerčné právne databázy. Príklady v komentári sú fiktívne a slúžia len na ilustráciu. **Judikatúra nie je súčasťou tejto verzie.**
 
 ## Licencia a výhrada
 
